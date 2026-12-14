@@ -39,7 +39,6 @@ Thumbs.db
 # Other #
 ######################
 **/node_modules
-**/js
 **/package.json 
 **/tsconfig.json
 **/package-lock.json

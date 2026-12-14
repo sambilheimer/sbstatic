@@ -1,42 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sam Bilheimer Portfolio</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-</head>
-<body id="bodyStyle" class="">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+  </head>
+  <body id="bodyStyle" class="">
     <header>
-        <div class="logoIcon" id="toggle"></div>
-        <h2>Sam Bilheimer</h2>
-        <nav>
-        </nav>
+      <div class="logoIcon" id="toggle"></div>
+      <h2>Sam Bilheimer</h2>
+      <nav></nav>
     </header>
     <main>
-        <div class="dotcontainer">
-            <div class="dottedBG dbg1"></div>
-            <div class="dottedBG dbg2"></div>
+      <div class="dotcontainer">
+        <div class="dottedBG dbg1"></div>
+        <div class="dottedBG dbg2"></div>
+      </div>
+      <div class="hero">
+        <div class="heroTxt">
+          <h3>
+            Hey, thanks for visiting. I’m working on some
+            <strong>updates</strong> to this place. If you need anything in the
+            meantime, email me at:
+            <em><strong>sambilheimer@gmail.com</strong></em>
+          </h3>
+          <p class="quickList">
+            (01) Web Dev<br />
+            (02) Photos<br />
+            (03) Video<br />
+            (04) Words<br />
+            (05) 3D
+          </p>
         </div>
-        <div class="hero">
-            <div class="heroTxt">
-                <h3>Hey, thanks for visiting. I’m working on some <strong>updates</strong> to this place. If you need anything in the meantime, email me at: <em><strong>sambilheimer@gmail.com</strong></em></h3>
-                <p class="quickList">(01) Web Dev<br>
-                    (02) Photos<br>
-                    (03) Video<br>
-                    (04) Words<br>
-                    (05) 3D</p>
-            </div>
-            <div class="hero3d">
-                <script type="module" src="https://unpkg.com/@splinetool/viewer@1.2.4/build/spline-viewer.js"></script>
-                <spline-viewer loading-anim-type="spinner-small-dark" url="https://prod.spline.design/wuCbJ9kqJAbg1QT7/scene.splinecode"></spline-viewer>
-            </div>
+        <div class="hero3d">
+          <script
+            type="module"
+            src="https://unpkg.com/@splinetool/viewer@1.2.4/build/spline-viewer.js"
+          ></script>
+          <spline-viewer
+            loading-anim-type="spinner-small-dark"
+            url="https://prod.spline.design/wuCbJ9kqJAbg1QT7/scene.splinecode"
+          ></spline-viewer>
         </div>
+      </div>
     </main>
     <footer>
-        <p>The End.</p>
+      <p>The End.</p>
     </footer>
     <script src="js/scripts.js"></script>
-</body>
+  </body>
 </html>

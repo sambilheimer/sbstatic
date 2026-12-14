@@ -1,38 +1,42 @@
 @font-face {
     font-family: 'Mntrl';
-    src: url('../assets/JetBrainsMonoNL-Thin.woff') format('woff');
+    src: url('../assets/JetBrainsMonoNL-Thin.woff2') format('woff2'),
+         url('../assets/JetBrainsMonoNL-Thin.woff') format('woff');
+    font-display: swap;
     font-weight: 100;
     font-style: normal;
 }
 @font-face {
     font-family: 'Mntrl';
-    src: url('../assets/JetBrainsMonoNL-ThinItalic.woff') format('woff');
+    src: url('../assets/JetBrainsMonoNL-ThinItalic.woff2') format('woff2'),
+         url('../assets/JetBrainsMonoNL-ThinItalic.woff') format('woff');
+    font-display: swap;
     font-weight: 100;
     font-style: italic;
 }
 @font-face {
     font-family: 'Mntrl';
-    src: url('../assets/JetBrainsMonoNL-Medium.woff') format('woff');
+    src: url('../assets/JetBrainsMonoNL-Medium.woff2') format('woff2'),
+         url('../assets/JetBrainsMonoNL-Medium.woff') format('woff');
+    font-display: swap;
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Mntrl';
-    src: url('../assets/JetBrainsMonoNL-MediumItalic.woff') format('woff');
+    src: url('../assets/JetBrainsMonoNL-MediumItalic.woff2') format('woff2'),
+         url('../assets/JetBrainsMonoNL-MediumItalic.woff') format('woff');
+    font-display: swap;
     font-weight: normal;
     font-style: italic;
 }
 @font-face {
     font-family: 'Mntrl';
-    src: url('../assets/JetBrainsMonoNL-ExtraBold.woff') format('woff');
+    src: url('../assets/JetBrainsMonoNL-ExtraBold.woff2') format('woff2'),
+         url('../assets/JetBrainsMonoNL-ExtraBold.woff') format('woff');
+    font-display: swap;
     font-weight: bold;
     font-style: normal;
-}
-@font-face {
-    font-family: 'Ssse';
-    src: url('../assets/Suisse-Intl-Mono.ttf') format('ttf');
-    font-weight: 500;
-    font-style: bold;
 }
 * body {
     font-family: 'Mntrl', sans-serif;
@@ -128,6 +132,11 @@ div.hero3d {
     align-items: center;
     z-index: 1;
 }
+#hero3d {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+}
 main {
     overflow: hidden;
     box-sizing: border-box;
@@ -157,9 +166,6 @@ body {
 		linear-gradient(90deg, var(--dot-bg) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
 		linear-gradient(var(--dot-bg) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
 		var(--dot-color);
-}
-.test{
-    background: linear-gradient(90deg, #121212 calc(32px - 1px), transparent 1%) center / 32px 32px, linear-gradient(#121212 calc(32px - 1px), transparent 1%) center / 32px 32px, #ffffff;
 }
 .dottedBG {
     animation: bgfade linear both;
